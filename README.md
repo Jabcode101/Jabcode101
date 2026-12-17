@@ -21,7 +21,7 @@ This GitHub showcases my technical projects, engineering decisions, problem-solv
 
 ## 🤖 AI Infrastructure & Automation
 
-- [Operation BRAINS – Security-Focused, Self-Hosted AI Automation Infrastructure](REPOSITORY_URL)
+- [Operation BRAINS – Security-Focused, Self-Hosted AI Automation Infrastructure](https://github.com/Jabcode101/Operation-BRAINS/blob/main/README.md)
 
 <hr/>
 
