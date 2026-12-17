@@ -1,4 +1,4 @@
-# <a href="https://www.linkedin.com/in/jacob-mutua-62w06a281/">Jacob Mutua</a>'s IT and Cybersecurity Project Portfolio 🔐
+# <a href="https://www.linkedin.com/in/jacob-mutua-62w06a281/">Jacob</a>'s IT and Cybersecurity Project Portfolio 🔐
 
 I’m a cybersecurity professional with a passion for understanding how systems are attacked, defended, designed, and improved. My experience spans cybersecurity, IT, networking, vulnerability management, threat hunting, incident response, and security hardening.
 
