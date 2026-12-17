@@ -1,10 +1,12 @@
 # <a href="https://www.linkedin.com/in/jacob-mutua-62w06a281/">Jacob Mutua</a>'s IT and Cybersecurity Project Portfolio 🔐
 
-I’m a cybersecurity professional with a passion for understanding how systems are attacked, defended, and improved. My experience spans cybersecurity, IT, networking, vulnerability management, threat hunting, incident response, and security hardening.
+I’m a cybersecurity professional with a passion for understanding how systems are attacked, defended, designed, and improved. My experience spans cybersecurity, IT, networking, vulnerability management, threat hunting, incident response, and security hardening.
 
-I enjoy hands-on work that challenges me to investigate problems, connect evidence across different systems, and turn technical findings into practical security improvements. Outside of my professional experience, I continue building my skills through cybersecurity labs and projects involving KQL, threat detection, incident investigation, penetration testing, and security automation.
+I enjoy hands-on work that challenges me to investigate problems, connect evidence across different systems, and turn technical findings into practical security improvements. Beyond my professional experience, I continue expanding my technical skills through projects involving KQL, threat detection, incident investigation, penetration testing, security automation, and self-hosted AI infrastructure.
 
-This GitHub showcases some of that work and documents my continued growth in cybersecurity. Feel free to explore my projects and see how I approach real-world security challenges.
+I’m also exploring the intersection of artificial intelligence, cybersecurity, and infrastructure engineering, with a particular interest in designing secure, privacy-focused AI environments and automated workflows.
+
+This GitHub showcases my technical projects, engineering decisions, problem-solving approaches, and continued professional growth. Feel free to explore my work and see how I approach real-world technical challenges.
 
 
 ## ⚠️ Vulnerability Management Projects
@@ -17,6 +19,9 @@ This GitHub showcases some of that work and documents my continued growth in cyb
 - **[Threat Hunting Scenario (MySQL threat hunt)](https://github.com/Jabcode101/Threat-Hunting-Scenario-MySQL-Database-Compromise/tree/main)**
 - [Threat Hunting Scenario (Hunt 24 – TideGlass: Autonomous LLM Post-Exploitation)](https://github.com/Jabcode101/Threat-Hunt-Autonomous-LLM-Post-Exploitation/blob/main/README.md)
 
+## 🤖 AI Infrastructure & Automation
+
+- [Operation BRAINS – Security-Focused, Self-Hosted AI Automation Infrastructure](REPOSITORY_URL)
 
 <hr/>
 
